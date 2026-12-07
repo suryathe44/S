@@ -1,0 +1,475 @@
+{
+  "players": {
+    "pl-mxcw4fh4-c5yvu": {
+      "playerId": "pl-mxcw4fh4-c5yvu",
+      "username": "Viper_5yvu",
+      "level": 1,
+      "xp": 125,
+      "xpToNext": 200,
+      "coins": 215,
+      "selectedSkin": "cyber-neon",
+      "selectedTrail": "neon-pulse",
+      "selectedFoodSkin": "energy-orb",
+      "customPrimaryColor": "#00f5d4",
+      "customSecondaryColor": "#f72585",
+      "unlockedSkins": [
+        "cyber-neon",
+        "emerald-viper",
+        "custom-chroma"
+      ],
+      "unlockedTrails": [
+        "none",
+        "neon-pulse"
+      ],
+      "unlockedFoodSkins": [
+        "energy-orb",
+        "arcade-apple"
+      ],
+      "unlockedMaps": [
+        "classic-grid",
+        "neon-cyber",
+        "lava-world",
+        "ice-world",
+        "jungle-arena",
+        "space-arena",
+        "candy-world",
+        "retro-arcade"
+      ],
+      "achievements": [
+        "first_bite"
+      ],
+      "completedMissions": [],
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "stats": {
+        "gamesPlayed": 1,
+        "wins": 0,
+        "totalKills": 0,
+        "totalFoodEaten": 0,
+        "bestClassicScore": 0,
+        "bestArenaScore": 0,
+        "bestInfiniteScore": 0,
+        "bestBattleRoyaleRank": null,
+        "totalPlayTimeSec": 2
+      },
+      "matchHistory": [
+        {
+          "matchId": "solo-1796624988025-1qg0",
+          "mode": "classic",
+          "mapId": "neon-cyber",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 2,
+          "won": false,
+          "xpEarned": 125,
+          "coinsEarned": 65,
+          "timestamp": 1796624988029,
+          "unlockedAchievements": [
+            "first_bite"
+          ]
+        }
+      ]
+    },
+    "pl-mxcw5tek-21tnd": {
+      "playerId": "pl-mxcw5tek-21tnd",
+      "username": "mutthi",
+      "level": 1,
+      "xp": 0,
+      "xpToNext": 200,
+      "coins": 150,
+      "selectedSkin": "cyber-neon",
+      "selectedTrail": "neon-pulse",
+      "selectedFoodSkin": "energy-orb",
+      "customPrimaryColor": "#00f5d4",
+      "customSecondaryColor": "#f72585",
+      "unlockedSkins": [
+        "cyber-neon",
+        "emerald-viper",
+        "custom-chroma"
+      ],
+      "unlockedTrails": [
+        "none",
+        "neon-pulse"
+      ],
+      "unlockedFoodSkins": [
+        "energy-orb",
+        "arcade-apple"
+      ],
+      "unlockedMaps": [
+        "classic-grid",
+        "neon-cyber",
+        "lava-world",
+        "ice-world",
+        "jungle-arena",
+        "space-arena",
+        "candy-world",
+        "retro-arcade"
+      ],
+      "achievements": [],
+      "completedMissions": [],
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "stats": {
+        "gamesPlayed": 0,
+        "wins": 0,
+        "totalKills": 0,
+        "totalFoodEaten": 0,
+        "bestClassicScore": 0,
+        "bestArenaScore": 0,
+        "bestInfiniteScore": 0,
+        "bestBattleRoyaleRank": null,
+        "totalPlayTimeSec": 0
+      },
+      "matchHistory": []
+    },
+    "pl-p1-mxcwckb8-qx6": {
+      "playerId": "pl-p1-mxcwckb8-qx6",
+      "username": "SuryaPro",
+      "level": 1,
+      "xp": 125,
+      "xpToNext": 200,
+      "coins": 215,
+      "selectedSkin": "cyber-neon",
+      "selectedTrail": "neon-pulse",
+      "selectedFoodSkin": "energy-orb",
+      "customPrimaryColor": "#00f5d4",
+      "customSecondaryColor": "#f72585",
+      "unlockedSkins": [
+        "cyber-neon",
+        "emerald-viper",
+        "custom-chroma"
+      ],
+      "unlockedTrails": [
+        "none",
+        "neon-pulse"
+      ],
+      "unlockedFoodSkins": [
+        "energy-orb",
+        "arcade-apple"
+      ],
+      "unlockedMaps": [
+        "classic-grid",
+        "neon-cyber",
+        "lava-world",
+        "ice-world",
+        "jungle-arena",
+        "space-arena",
+        "candy-world",
+        "retro-arcade"
+      ],
+      "achievements": [
+        "first_bite"
+      ],
+      "completedMissions": [],
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "stats": {
+        "gamesPlayed": 1,
+        "wins": 0,
+        "totalKills": 0,
+        "totalFoodEaten": 0,
+        "bestClassicScore": 0,
+        "bestArenaScore": 0,
+        "bestInfiniteScore": 0,
+        "bestBattleRoyaleRank": null,
+        "totalPlayTimeSec": 1
+      },
+      "matchHistory": [
+        {
+          "matchId": "solo-1796627271609-2lca",
+          "mode": "challenge",
+          "mapId": "classic-grid",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 1,
+          "won": false,
+          "xpEarned": 125,
+          "coinsEarned": 65,
+          "timestamp": 1796627271614,
+          "unlockedAchievements": [
+            "first_bite"
+          ]
+        }
+      ]
+    },
+    "pl-p2-mxcwdpb5-uce": {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 3,
+      "xp": 26,
+      "xpToNext": 581,
+      "coins": 84,
+      "selectedSkin": "custom-chroma",
+      "selectedTrail": "none",
+      "selectedFoodSkin": "energy-orb",
+      "customPrimaryColor": "#00f5d4",
+      "customSecondaryColor": "#f72585",
+      "unlockedSkins": [
+        "cyber-neon",
+        "emerald-viper",
+        "custom-chroma",
+        "retro-pixel",
+        "candy-twist",
+        "magma-dragon"
+      ],
+      "unlockedTrails": [
+        "none",
+        "neon-pulse"
+      ],
+      "unlockedFoodSkins": [
+        "energy-orb",
+        "arcade-apple"
+      ],
+      "unlockedMaps": [
+        "classic-grid",
+        "neon-cyber",
+        "lava-world",
+        "ice-world",
+        "jungle-arena",
+        "space-arena",
+        "candy-world",
+        "retro-arcade"
+      ],
+      "achievements": [
+        "first_bite"
+      ],
+      "completedMissions": [
+        "mission_play_3"
+      ],
+      "dailyStreak": 1,
+      "lastDailyClaimDate": "2026-12-07",
+      "stats": {
+        "gamesPlayed": 8,
+        "wins": 0,
+        "totalKills": 0,
+        "totalFoodEaten": 6,
+        "bestClassicScore": 75,
+        "bestArenaScore": 0,
+        "bestInfiniteScore": 0,
+        "bestBattleRoyaleRank": null,
+        "totalPlayTimeSec": 37
+      },
+      "matchHistory": [
+        {
+          "matchId": "solo-1796626579656-ehfx",
+          "mode": "challenge",
+          "mapId": "classic-grid",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 1,
+          "won": false,
+          "xpEarned": 25,
+          "coinsEarned": 15,
+          "timestamp": 1796626579660,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796626351889-lcrg",
+          "mode": "classic",
+          "mapId": "neon-cyber",
+          "score": 75,
+          "length": 10,
+          "kills": 0,
+          "durationSec": 26,
+          "won": false,
+          "xpEarned": 46,
+          "coinsEarned": 19,
+          "timestamp": 1796626351891,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796626301382-ftjx",
+          "mode": "challenge",
+          "mapId": "classic-grid",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 1,
+          "won": false,
+          "xpEarned": 25,
+          "coinsEarned": 15,
+          "timestamp": 1796626301384,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796626295164-0vb7",
+          "mode": "challenge",
+          "mapId": "classic-grid",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 3,
+          "won": false,
+          "xpEarned": 25,
+          "coinsEarned": 15,
+          "timestamp": 1796626295166,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796626286597-bery",
+          "mode": "challenge",
+          "mapId": "classic-grid",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 1,
+          "won": false,
+          "xpEarned": 25,
+          "coinsEarned": 15,
+          "timestamp": 1796626286600,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796626090468-aqxd",
+          "mode": "classic",
+          "mapId": "neon-cyber",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 2,
+          "won": false,
+          "xpEarned": 175,
+          "coinsEarned": 95,
+          "timestamp": 1796626090476,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796625637334-ex96",
+          "mode": "classic",
+          "mapId": "neon-cyber",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 1,
+          "won": false,
+          "xpEarned": 25,
+          "coinsEarned": 15,
+          "timestamp": 1796625637337,
+          "unlockedAchievements": []
+        },
+        {
+          "matchId": "solo-1796625609717-l7fd",
+          "mode": "classic",
+          "mapId": "neon-cyber",
+          "score": 0,
+          "length": 4,
+          "kills": 0,
+          "durationSec": 2,
+          "won": false,
+          "xpEarned": 125,
+          "coinsEarned": 65,
+          "timestamp": 1796625609720,
+          "unlockedAchievements": [
+            "first_bite"
+          ]
+        }
+      ]
+    }
+  },
+  "leaderboard": [
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 2,
+      "mode": "classic",
+      "score": 75,
+      "kills": 0,
+      "mapId": "neon-cyber",
+      "achievedAt": "2026-12-07T06:52:31.893Z"
+    },
+    {
+      "playerId": "pl-mxcw4fh4-c5yvu",
+      "username": "Viper_5yvu",
+      "level": 1,
+      "mode": "classic",
+      "score": 0,
+      "kills": 0,
+      "mapId": "neon-cyber",
+      "achievedAt": "2026-12-07T06:29:48.031Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 1,
+      "mode": "classic",
+      "score": 0,
+      "kills": 0,
+      "mapId": "neon-cyber",
+      "achievedAt": "2026-12-07T06:40:09.722Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 1,
+      "mode": "classic",
+      "score": 0,
+      "kills": 0,
+      "mapId": "neon-cyber",
+      "achievedAt": "2026-12-07T06:40:37.339Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 2,
+      "mode": "classic",
+      "score": 0,
+      "kills": 0,
+      "mapId": "neon-cyber",
+      "achievedAt": "2026-12-07T06:48:10.479Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 2,
+      "mode": "challenge",
+      "score": 0,
+      "kills": 0,
+      "mapId": "classic-grid",
+      "achievedAt": "2026-12-07T06:51:26.602Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 2,
+      "mode": "challenge",
+      "score": 0,
+      "kills": 0,
+      "mapId": "classic-grid",
+      "achievedAt": "2026-12-07T06:51:35.168Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 2,
+      "mode": "challenge",
+      "score": 0,
+      "kills": 0,
+      "mapId": "classic-grid",
+      "achievedAt": "2026-12-07T06:51:41.386Z"
+    },
+    {
+      "playerId": "pl-p2-mxcwdpb5-uce",
+      "username": "Viper_-uce",
+      "level": 3,
+      "mode": "challenge",
+      "score": 0,
+      "kills": 0,
+      "mapId": "classic-grid",
+      "achievedAt": "2026-12-07T06:56:19.662Z"
+    },
+    {
+      "playerId": "pl-p1-mxcwckb8-qx6",
+      "username": "SuryaPro",
+      "level": 1,
+      "mode": "challenge",
+      "score": 0,
+      "kills": 0,
+      "mapId": "classic-grid",
+      "achievedAt": "2026-12-07T07:07:51.615Z"
+    }
+  ],
+  "friends": {}
+}
